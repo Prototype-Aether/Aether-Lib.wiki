@@ -4,3 +4,5 @@
 |1001      |Link Module terminated.|
 |1002      |Function timed out.|
 |1003      |Failed to lock mutex.|
+|1004      |Failed to initialize Module.|
+|1005      |Failed to retrieve mutex lock of user.|
