@@ -6,3 +6,4 @@
 |1003      |Failed to lock mutex.|
 |1004      |Failed to initialize Module.|
 |1005      |Failed to retrieve mutex lock of user.|
+|1006      |Failed to set timeout.|
