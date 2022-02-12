@@ -5,7 +5,7 @@
 |1002      |Function timed out.|
 |1003      |Failed to lock mutex.|
 |1004      |Failed to initialize Module.|
-|1005      |Failed to retrieve mutex lock of user.|
+|1005      |User not connected.|
 |1006      |Failed to set timeout.|
 |1007      |Failed to parse yaml config|
 |1008      |Failed to read configuration file|
