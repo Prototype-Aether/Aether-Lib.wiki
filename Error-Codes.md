@@ -7,3 +7,5 @@
 |1004      |Failed to initialize Module.|
 |1005      |Failed to retrieve mutex lock of user.|
 |1006      |Failed to set timeout.|
+|1007      |Failed to parse yaml config|
+|1008      |Failed to read configuration file|
