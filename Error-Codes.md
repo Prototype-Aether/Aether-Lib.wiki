@@ -1,7 +1,7 @@
 |Error Code|Description             |
 |----------|------------------------|
 |1000      |System Time may have changed during initialization|
-|1001      |Link Module terminated.|
+|1001      |Link Receive module stopped.|
 |1002      |Function timed out.|
 |1003      |Failed to lock mutex.|
 |1004      |Failed to initialize Module.|
