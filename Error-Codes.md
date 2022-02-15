@@ -10,3 +10,5 @@
 |1007      |Failed to parse yaml config|
 |1008      |Failed to read configuration file|
 |1009      |Failed to read default configuration file|
+|1010      |Failed to send request.|
+|1011      |Handshake failed.|
