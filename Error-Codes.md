@@ -13,6 +13,4 @@
 |1010      |Failed to send request.|
 |1011      |Handshake failed.|
 
-|Shift|Working days|Holidays|
-|----------|----------|----------|
-|Shift 1      |Starts on monday, ends on friday| no saturday, sunday|
+
